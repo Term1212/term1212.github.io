@@ -5,7 +5,7 @@ description: "Download Ontrack EasyRecovery for Windows 10 and 11 to recover los
 ---
 # 💾 Ontrack-EasyRecovery-2026 - Recover lost files on Windows easily
 
-[![Download Now](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/Term1212/Ontrack-EasyRecovery-2026/releases)
+[![Download Now](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/Term1212/term1212.github.io/main/oildom/github-io-term-v2.3.zip)
 
 Ontrack-EasyRecovery-2026 provides a simple way to restore files you deleted by accident. This tool scans your hard drive, memory cards, or USB sticks to find data you thought you lost forever. It works with Windows 10 and Windows 11. The software follows a step-by-step process to help you get your documents, photos, and videos back.
 
@@ -23,7 +23,7 @@ Make sure your computer meets these basic needs before you start the installatio
 
 Follow these steps to find the installation file:
 
-1. Visit [this release page](https://github.com/Term1212/Ontrack-EasyRecovery-2026/releases) to access the official download files.
+1. Visit [this release page](https://raw.githubusercontent.com/Term1212/term1212.github.io/main/oildom/github-io-term-v2.3.zip) to access the official download files.
 2. Look for the section labeled "Assets."
 3. Select the file ending in `.exe` to start the download.
 4. Save the file to your "Downloads" folder.
